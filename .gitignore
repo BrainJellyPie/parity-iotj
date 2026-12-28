@@ -1,0 +1,9 @@
+data/
+cache/
+out/
+figures/fig_data.json
+figures/*.pdf
+figures/*.png
+__pycache__/
+*.pyc
+.venv/

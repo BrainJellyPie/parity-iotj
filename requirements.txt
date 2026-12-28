@@ -1,0 +1,15 @@
+# tested with Python 3.13
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+torch==2.16.0
+numba==0.68.1
+matplotlib==3.11.2
+h5py==3.16.0
+openpyxl==3.1.5
+pyarrow==27.0.0
+# only for the comparison with MantisV2 (main.py baselines, external.py more, external2.py more); the pretrained weights are downloaded from Hugging Face
+mantis-tsfm==1.1.0
+huggingface-hub==2.8.0
